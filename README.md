@@ -18,3 +18,6 @@ python USVHackathon.py
 ```bash
 pip install -r requirements.txt
 ```
+
+## Canva Link
+https://www.canva.com/design/DAG74O6oefY/qcFXvSfKNNHT_3MWiicNXA/edit
